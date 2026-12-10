@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LongTail Scout — Solana New-Pool &amp; Due-Diligence Agent</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">◎</div>
+    <div>
+      <h1>LongTail Scout</h1>
+      <p>Solana new-pool scout + token due-diligence agent</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="modeBadge" class="badge">loading…</span>
+    <button id="refreshBtn" class="btn">↻ Rescan</button>
+    <button id="exportBtn" class="btn primary">⬇ Export brief (.md)</button>
+  </div>
+</header>
+
+<div id="warning" class="warning" hidden></div>
+
+<section class="stats" id="stats"></section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>🔎 Token due diligence</h2>
+    <p>Paste a Solana mint address. The agent scores its deepest pool and shows the evidence.</p>
+  </div>
+  <form id="diligenceForm" class="diligence">
+    <input id="mintInput" type="text" placeholder="Solana mint address…" autocomplete="off" spellcheck="false" />
+    <button class="btn primary" type="submit">Run diligence</button>
+  </form>
+  <pre id="memo" class="memo" hidden></pre>
+</section>
+
+<section class="panel">
+  <div class="panel-head row">
+    <div>
+      <h2>🌱 New &amp; trending Solana pools</h2>
+      <p>Scored 0–100 on liquidity, volume quality, buy pressure, buyer breadth, FDV fragility, pump/crash risk and pool age. Click a pool for the full evidence.</p>
+    </div>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search name / symbol…" />
+      <select id="gradeFilter">
+        <option value="">All grades</option>
+        <option value="AB">Watch (A/B)</option>
+        <option value="C">Caution (C)</option>
+        <option value="DF">Avoid (D/F)</option>
+      </select>
+      <select id="sortBy">
+        <option value="score">Sort: score</option>
+        <option value="liquidityUsd">Sort: liquidity</option>
+        <option value="volume24hUsd">Sort: volume</option>
+        <option value="ageMinutes">Sort: youngest</option>
+      </select>
+    </div>
+  </div>
+  <div id="pools" class="pools"></div>
+</section>
+
+<aside id="drawer" class="drawer" hidden>
+  <button id="drawerClose" class="btn small">✕ Close</button>
+  <pre id="drawerBody" class="memo"></pre>
+</aside>
+
+<footer>
+  <p>Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko</a> (Solana onchain pools). Scores are transparent heuristics, not financial advice. Demo mode uses fictional fixtures — never trade on them.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
