@@ -1,0 +1,13 @@
+{
+  "name": "longtail-scout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Solana new-pool scout + token due-diligence agent powered by the CoinGecko API",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}
