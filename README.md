@@ -9,12 +9,14 @@ Built fresh for the **CoinGecko Long Tail hackathon (AI Agents track)** on
 Superteam Earn, December 2026. This is a new, standalone project built
 during the hackathon window; it does not reuse any prior trading bot code.
 
-![Dashboard (demo preview render)](screenshots/dashboard-demo.png)
-![Pool detail with evidence (demo preview render)](screenshots/pool-detail-demo.png)
+![Dashboard (live CoinGecko data)](screenshots/dashboard-live.png)
+![Pool detail with evidence (live CoinGecko data)](screenshots/pool-detail-live.png)
+![Token due diligence (live CoinGecko data)](screenshots/diligence-live.png)
 
-> Screenshots above are preview renders from the built-in fictional demo
-> fixtures, labelled as such. Replace with live browser screenshots before
-> submitting if you have a CoinGecko key handy.
+> Screenshots above use live CoinGecko Solana onchain data fetched
+> 2026-12-11 with the hackathon Analyst key (40 pools scanned: 11 graded
+> A/B, 25 flagged avoid D/F). Labelled demo-mode renders are also kept in
+> `screenshots/` for keyless evaluation.
 
 ## What it does
 
